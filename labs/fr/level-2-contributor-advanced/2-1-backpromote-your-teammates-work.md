@@ -5,7 +5,7 @@ description: "Votre org de développement est en retard sur integration. Faites-
 level: 2
 lab: 1
 lang: fr
-source_rev: "2b7aea2c9c83c95aa01679926b4e9698d2293d35"
+source_rev: "63a4bf9c755f51d2c96ea5e1b7fa7ea6f25b615f"
 screenshots:
   - annotated/vscode/sidebar-commands-custom-menu-2--training-menu
   - annotated/web/github-pr-files
@@ -27,7 +27,7 @@ depends_on:
 
 **Niveau** : 2 Contributeur avancé
 
-**Durée** : ~40 min<!-- observed --> (observé : médiane 43 min, 24 participants, le plus rapide 12 min)<!-- /observed -->
+**Durée** : ~45 min<!-- observed --> (observé : médiane 45 min, 25 participants, le plus rapide 12 min)<!-- /observed -->
 
 **Vous allez** : rapatrier dans votre propre org de dev la story mergée par un collègue, décider
 quoi garder quand l'outil vous le demande, et apprendre ce qu'un backpromote ne fera jamais pour
